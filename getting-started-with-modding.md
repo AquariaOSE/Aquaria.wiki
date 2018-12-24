@@ -28,6 +28,10 @@ If you plan to write code or edit some of the game's data files (txt, xml, lua, 
 * Gedit
 * Kate
 
+### Mac
+
+* Whatever. Try not to pay too much money.
+
 ### Multi-platform
 
 * [Visual Studio Code](https://code.visualstudio.com)
