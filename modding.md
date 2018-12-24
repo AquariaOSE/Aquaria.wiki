@@ -15,6 +15,7 @@ Features that only exist in the open-source version will be marked as such (labe
 
 ### Basics
 
+* [[Getting started|getting-started]]
 * [[FAQ|faq]]
 * [[Create/Modify a map|map-basics]]
 * [[Tilesets|tilesets]]
