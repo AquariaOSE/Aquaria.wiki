@@ -5,7 +5,7 @@ There are three major versions:
 
 * **1.0.x** (2007-2008, Windows only)
 * **1.1.x** (2008-...), an update of 1.0.x a year after the initial release. This is the branch that OSE is based on.
-* **1.2.x** (2011-...), based on 1.1.1 prior to open-sourcing, with a rewritten engine and many other changes. This is the branch that became the iPad version and later the Android version.
+* **1.2.x** (2011-...), based on 1.1.1 prior to open-sourcing, with a rewritten engine and many other changes. This is the branch that became the [iPad version](http://www.bit-blot.com/?p=267) and later the Android version.
 
 # 1.0.x (2007-2008, Windows only)
 
@@ -23,9 +23,9 @@ If, for some reason, you still have this version, upgrade to 1.1.x as described 
 
 The 1.1.x versions are very compatible and functionally equal. There are a few differences to watch out for that are described below. Known versions:
 
-* **1.1.0** (Mac: Humble Bundle, Ambrosia Software)
-* **1.1.1** (Windows: Plimus, Humble Bundle, Humble Store, GOG.com)
-* **1.1.2** (Windows version on Steam)
+* **[1.1.0](http://www.bit-blot.com/?p=136)** (Mac: Humble Bundle, Ambrosia Software)
+* **[1.1.1](http://www.bit-blot.com/?p=180)** (Windows: Plimus, Humble Bundle, Humble Store, GOG.com)
+* **[1.1.2](http://www.bit-blot.com/?p=191)** (Windows version on Steam)
 * **1.1.3** (All Linux versions)
 
 ### Known bugs / problems / annoyances
