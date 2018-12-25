@@ -12,7 +12,7 @@ Note that by default you'll only be able to open the editor in mods; for vanilla
 
 It's generally advised to save often when using the editor. Sometimes there are weird problems that are usually fixed when the map is reloaded, but for this to be effective you need to _actually save it before reloading_!
 
-Most of the editor functions are mapped to hotkeys that are not displayed anywhere in-game. This page aims to be a complete collection of all available keyboard controls. To efficiently edit maps you'll have to learn them; it doesn't take long and quite easy after getting used to the basics.
+Most of the editor functions are mapped to hotkeys that are not displayed anywhere in-game. This page aims to be a complete collection of all available keyboard controls. To efficiently edit maps you'll have to learn them; it doesn't take long and is quite easy after getting used to the basics.
 
 The mouse is mainly used to place and move things around, to adjust the size of objects, and to move the camera.
 
