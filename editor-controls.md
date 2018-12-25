@@ -12,9 +12,11 @@ It's generally advised to save often when using the editor. Sometimes there are 
 
 # Keyboard gotchas
 
+Editor controls are hard-coded, that means you can't change them.
+
 This wiki uses the [US keyboard layout](https://en.wikipedia.org/wiki/File:IBM_Model_M.png) as a reference. Remember that the US keyboard layout is not the only one in existence. 
 
-If you use e.g. a [german keyboard](https://en.wikipedia.org/wiki/File:IBM_Model_M_1391403_keyboard.jpg) you'll have to adapt in your head.
+If you use e.g. the [german keyboard layout](https://en.wikipedia.org/wiki/File:IBM_Model_M_1391403_keyboard.jpg) you'll have to adapt in your head.
 
 ### OSE version (using SDL 2)
 
