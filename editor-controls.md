@@ -174,7 +174,7 @@ Key bindings:
 * _N_: Change node label
 * _Y_: Toggle between circular and rectangular area.
 * _T_: Reverse the path (positions)
-
+* _Backspace_/_Delete_: Delete currently hovered position. If this is the only position left, delete the node.
 
 # Reloading a map
 
