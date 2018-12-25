@@ -24,8 +24,8 @@ Features that only exist in the open-source version will be marked as such (labe
 ### Level editor
 
 * [[Editor controls|editor-controls]]
-* [[List of entities|entity-list]]
-* [[List of nodes|node-list]]
+* [[Entities|entities]]
+* [[Nodes|nodes]]
 * [[Layers|layers]]
 * [[Particle viewer|particle-viewer]]
 * [[Animation editor|animation-editor]]
