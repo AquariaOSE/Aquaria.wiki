@@ -14,7 +14,7 @@ Internally, the game uses a lot more layers, but only some are available in the 
   * Layer 4: The black background is located here.
      * While you are in the editor: When tiles are moved to the front they are in front of the background; when they are moved to back, they are behind the background.
      * When the map is loaded, tiles will always be **under** the black background! (Their relative order stays the same, just the black background is added after the game engine has loaded the map, which means it will be drawn over every tile on the map.)
-       * Which in turn implies that if you change the relative order mid-game via scripting, **then** things might be drawn before the black background.
+       * Which in turn implies that if you change the relative order mid-game via scripting, **then** things might be drawn in front of the black background.
      * All layers after this are in front of the black background
   * Layer 5: Auto-generated wall tiles are placed here. See [[Map basics|map-basics#modify-a-map]]. Do not use this layer for your own tiles unless you know what you are doing.
   * Layers 6, 7: In front of the previous layers but still behind entities.
