@@ -85,4 +85,4 @@ If the white graphic was drawn first it would be overdrawn by the black one and 
 
 When you're inside of a tile on the dark layer, the minimap gets blacked out and the world map gets disabled similar to when you are inside of a [[RADARHIDE node|nodes]], except that when in sun form, everything functions normally.
 
-This is a hard-coded feature. _TODO: document OSE overrides_
+This is a [[hard-coded|hardcoded-vs-scripted]] feature. _TODO: document OSE overrides_
