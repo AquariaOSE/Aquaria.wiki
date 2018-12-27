@@ -21,6 +21,7 @@ Internally, the game uses a lot more layers, but only some are available in the 
   * (Entities & particles come somewhere around here)
   * Layers 8, 9: In front of everything else.
   * (The dark layer comes somewhere around here)
+* There is an editor bug that sometimes assigns parallax properties to tiles moved from parallax layers to normal layers. You will notice if tiles on the regular layers suddenly move slower than the camera. If this happens to you, save the map, reload, then put the tile where it's supposed to go. Don't even try to arrange the tiles right before reloading, that will do more harm than good.
 
 ### Tips / typical layer use:
 * Layer 1: Non-parallax-scrolling repeat backgrounds
