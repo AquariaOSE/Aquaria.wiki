@@ -18,7 +18,7 @@ For scripting information, see [[Entity scripting|entity-scripting]]
 
 Most entities have a script attached. There are some exceptions, the following entities are handled internally and have no script:
 
-* Gas Cloud (green cloud that does damage, appears in mithalas cathedral)
+* Gas Cloud (green cloud that does damage, appears in Mithalas cathedral)
 * Avatar (Internal name for Naija)
 * FlockEntity (Fish grouped in a school as placed by the `<SchoolFish>` tag in a map XML file). There are two variations: Fish that are spawned in the foreground do regular shot collision and die when hit; fish in the background are unkillable by normal means and purely decoration.
 * Ingredients
