@@ -1,6 +1,6 @@
 # Original resource
 
-The original modding wiki was located under http://aquariawiki.ryanballantyne.name but has fallen into disarray. [An old snapshot is available on archive.org](http://aquariawiki.ryanballantyne.name).
+The original modding wiki was located under http://aquariawiki.ryanballantyne.name but has fallen into disarray. [An old snapshot is available on archive.org](https://web.archive.org/web/20130502235728/http://aquariawiki.ryanballantyne.name/wiki/index.php/Main_Page).
 
 This wiki is an attempt to revive most of the content and update it as necessary.
 Features that only exist in the open-source version will be marked as such (labelled with _OSE_).
