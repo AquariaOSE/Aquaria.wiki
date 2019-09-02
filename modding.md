@@ -20,7 +20,6 @@ If you have questions that are not answered here, hop on the [#bitblot IRC](http
 * [[Getting started|getting-started-with-modding]]
 * [[FAQ|faq]]
 * [[Create/Modify a map|map-basics]]
-* [[Tilesets|tilesets]]
 * [[Warping between maps|map-warps]]
 
 ### Level editor
@@ -32,6 +31,19 @@ If you have questions that are not answered here, hop on the [#bitblot IRC](http
 * [[Particle viewer|particle-viewer]]
 * [[Animation editor|animation-editor]]
 
+### Data and resources
+* [[Tilesets|tilesets]]
+* [[Particle effects|particles]]
+* [[Animations|animations]]
+* [[Songs|songs]]
+* [[Shots|shots]]
+* [[Mod properties|mod.xml]]
+* [[Voiceover and subtitles|vox-subs]]
+* [[Sound effects|sound-effects]]
+* [[Entity groups|entitygroups.txt]]
+* [[Precache|precache.txt]]
+* [[World map|worldmap.txt]]
+
 ### Scripting
 
 * [[How to Lua|lua-basics]]
@@ -39,6 +51,7 @@ If you have questions that are not answered here, hop on the [#bitblot IRC](http
 * [[Guide to entity scripting|entity-scripting]]
 * [[Guide to node scripting|node-scripting]]
 * [[Template scripts|template-scripts]]
+* [[Other scripts|other-scripts]]
 
 ### Tutorials
 
