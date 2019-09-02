@@ -18,7 +18,7 @@ For scripting information, see [[Entity scripting|entity-scripting]]
 
 Most entities have a script attached. There are some exceptions, the following entities are handled internally and have no script:
 
-* Gas Cloud (green cloud that does damage, appears in Mithalas cathedral)
+* Gas Cloud (green cloud that does damage and applies a poison effect, appears in Mithalas cathedral)
 * Avatar (Internal name for Naija)
 * FlockEntity (Fish grouped in a school as placed by the `<SchoolFish>` tag in a [[map XML file|map-basics#schools-of-fish]]). There are two variations: Fish that are spawned in the foreground do regular shot collision and die when hit; fish in the background are unkillable by normal means and purely decoration.
 * Ingredients
@@ -27,5 +27,5 @@ Most entities have a script attached. There are some exceptions, the following e
 
 They can still be controlled by scripts though.
 
-Li, on the other hand, is completely script controlled, but receives a lot of special handling in the game's code. The Li entity, if Li is enabled, is actually spawned before the map file is even loaded. So if you have any super-special code that must run before anything else on map load, put it inside _li.lua_'s `init()` function, and stick `setFlag(1000, 100)` into your _mod-init.lua_'s `init()` function to enable Li from the very beginning.
+Li, on the other hand, is completely script controlled, but receives a lot of special handling in the game's code. The Li entity, if Li is enabled, is actually spawned before the map file is even loaded. So if you have any super-special code that must run before anything else on map load, put it inside _li.lua_'s `init()` function, and stick `setFlag(1000, 100)` into your [[mod-init.lua|other-scripts#mod-initlua]]'s `init()` function to enable Li from the very beginning.
 
