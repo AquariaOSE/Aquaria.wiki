@@ -52,6 +52,8 @@ If you have questions that are not answered here, hop on the [#bitblot IRC](http
 * [[Guide to node scripting|node-scripting]]
 * [[Template scripts|template-scripts]]
 * [[Other scripts|other-scripts]]
+* [[Object model|script-object-model]]
+* [[Function list|lua-function-list]]
 
 ### Tutorials
 
