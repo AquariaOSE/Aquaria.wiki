@@ -53,5 +53,10 @@ It's safe to alternate between modifying & applying the map template (_F11_, _F1
 * Remember that every time you save the map from the in-game editor, the XML file is updated. If you have the map open in a text editor at the same time make sure your editor picks up the file change, otherwise you might lose data if you save via map XML file in the text editor later.
 * Same thing applies when you modify the map in a text editor. Reload the map in-game afterwards; if you just continue editing, your changes will be gone the next time the map is saved.
 
+# Editing map files by hand
 
+For some things, editing map files by hand is necessary.
 
+## Schools of fish
+
+_TODO_
