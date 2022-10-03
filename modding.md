@@ -5,7 +5,7 @@ The original modding wiki was located under http://aquariawiki.ryanballantyne.na
 This wiki is an attempt to revive most of the content and update it as necessary.
 Features that only exist in the open-source version will be marked as such (labelled with _OSE_).
 
-If you have questions that are not answered here, hop on the [#bitblot IRC](https://webchat.esper.net/?channels=bitblot), ask your questions, and wait a few minutes or hours until someone notices you (we're not staring at our screens all day, geez).
+If you have questions that are not answered here, hop into one of the [chat rooms](https://github.com/AquariaOSE) and ask!
 
 # Resources
 
